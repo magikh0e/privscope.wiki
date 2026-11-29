@@ -1,0 +1,1 @@
+privscope by [magikh0e](https://magikh0e.pl/) · [source](https://github.com/magikh0e/privscope) · GPL-3.0-or-later · [write-up](https://magikh0e.pl/pubCode/privscope.html) · [buy me a coffee](https://buymeacoffee.com/magikh0e)
